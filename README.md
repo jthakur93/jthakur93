@@ -1,0 +1,1 @@
+<a href="https://jthakur93.github.io/portfolio/"><img src="banner.jpg" alt="Jyoti Thakur: where product, growth and marketing meet. I turn ambiguous problems into products, experiments and experiences. View my portfolio." width="100%"></a>
